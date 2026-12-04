@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | ปานเทพ ห่วงประโคน</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Prompt', 'sans-serif'] },
+          colors: {
+            brand: {
+              pink: '#EC4899',
+              pinkLight: '#FCE7F3',
+              blue: '#1E3A8A',
+              blueMid: '#2563EB',
+              blueLight: '#DBEAFE'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Prompt', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-slate-700 antialiased">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 font-semibold text-brand-blue">
+        <span class="w-9 h-9 rounded-full bg-gradient-to-br from-pink-400 to-blue-600 text-white grid place-items-center text-sm">PT</span>
+        <span class="hidden sm:block">ปานเทพ ห่วงประโคน</span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-1 ml-auto text-sm font-medium">
+        <li><a href="index.html" class="px-3.5 py-2 rounded-full text-slate-600 hover:bg-pink-50 hover:text-brand-pink transition">หน้าแรก</a></li>
+        <li><a href="about.html" class="px-3.5 py-2 rounded-full text-slate-600 hover:bg-pink-50 hover:text-brand-pink transition">เกี่ยวกับฉัน</a></li>
+        <li><a href="projects.html" class="px-3.5 py-2 rounded-full text-slate-600 hover:bg-pink-50 hover:text-brand-pink transition">ผลงาน</a></li>
+        <li><a href="activities.html" class="px-3.5 py-2 rounded-full text-slate-600 hover:bg-pink-50 hover:text-brand-pink transition">กิจกรรม</a></li>
+        <li><a href="contact.html" aria-current="page" class="px-3.5 py-2 rounded-full bg-brand-pink text-white shadow-sm">ติดต่อ</a></li>
+      </ul>
+
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-brand-blue hover:bg-pink-50" aria-label="เปิดเมนู" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+
+    <div id="mobileMenu" class="hidden md:hidden border-t border-pink-100 bg-white px-4 py-3 space-y-1 text-sm font-medium">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl text-slate-600 hover:bg-pink-50">หน้าแรก</a>
+      <a href="about.html" class="block px-4 py-2.5 rounded-xl text-slate-600 hover:bg-pink-50">เกี่ยวกับฉัน</a>
+      <a href="projects.html" class="block px-4 py-2.5 rounded-xl text-slate-600 hover:bg-pink-50">ผลงาน</a>
+      <a href="activities.html" class="block px-4 py-2.5 rounded-xl text-slate-600 hover:bg-pink-50">กิจกรรม</a>
+      <a href="contact.html" aria-current="page" class="block px-4 py-2.5 rounded-xl bg-brand-pink text-white">ติดต่อ</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== PAGE HEADER ===================== -->
+    <section class="bg-gradient-to-r from-pink-50 via-white to-blue-50 border-b border-pink-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 text-center">
+        <p class="text-brand-pink font-medium">Contact</p>
+        <h1 class="mt-1 text-3xl sm:text-4xl font-bold text-brand-blue">ติดต่อฉัน</h1>
+        <p class="mt-2 text-slate-500">สนใจสอบถามข้อมูลเพิ่มเติม ติดต่อได้ตามช่องทางด้านล่างเลยครับ</p>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 grid lg:grid-cols-2 gap-10">
+
+      <!-- ช่องทางติดต่อ + QR -->
+      <div class="space-y-6">
+        <div class="bg-white rounded-2xl border border-pink-100 shadow-sm p-6">
+          <h2 class="text-xl font-bold text-brand-blue">ช่องทางการติดต่อ</h2>
+          <!-- แก้ไขข้อมูลติดต่อเป็นของจริงของคุณ -->
+          <ul class="mt-5 space-y-4 text-sm">
+            <li class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-brand-pinkLight grid place-items-center text-xl">✉️</span>
+              <div><p class="text-slate-400">อีเมล</p><a href="mailto:panthep.example@email.com" class="font-medium text-brand-blue hover:text-brand-pink">panthep.example@email.com</a></div>
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-brand-blueLight grid place-items-center text-xl">📞</span>
+              <div><p class="text-slate-400">เบอร์โทรศัพท์</p><a href="tel:0800000000" class="font-medium text-brand-blue hover:text-brand-pink">08x-xxx-xxxx</a></div>
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-brand-pinkLight grid place-items-center text-xl">💬</span>
+              <div><p class="text-slate-400">Line ID</p><p class="font-medium text-brand-blue">@panthep.example</p></div>
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="w-11 h-11 rounded-xl bg-brand-blueLight grid place-items-center text-xl">📸</span>
+              <div><p class="text-slate-400">Instagram</p><p class="font-medium text-brand-blue">@panthep.example</p></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-gradient-to-br from-pink-50 to-blue-50 rounded-2xl border border-blue-100 p-6 flex flex-col sm:flex-row items-center gap-6">
+          <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png (ตัวอย่างนี้สร้างจากบริการ QR ออนไลน์) -->
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=10&color=1E3A8A&data=https%3A%2F%2Fline.me%2Fti%2Fp%2Fexample"
+               alt="QR Code Line"
+               onerror="this.onerror=null;this.src='https://placehold.co/300x300/FFFFFF/1E3A8A?text=QR+Code'"
+               class="w-40 aspect-square object-cover rounded-xl bg-white p-2 shadow-md">
+          <div class="text-center sm:text-left">
+            <p class="font-semibold text-brand-blue text-lg">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+            <p class="text-sm text-slate-500 mt-1">สะดวกติดต่อรวดเร็ว สอบถามข้อมูลผลงานและ Portfolio ได้ทันที</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ฟอร์มส่งข้อความ -->
+      <div class="bg-white rounded-2xl border border-blue-100 shadow-md p-6 sm:p-8 self-start">
+        <h2 class="text-xl font-bold text-brand-blue">ส่งข้อความถึงฉัน</h2>
+        <p class="text-sm text-slate-500 mt-1">กรอกข้อมูลแล้วกดส่ง ระบบจะเปิดแอปอีเมลของคุณพร้อมข้อความที่เตรียมไว้</p>
+
+        <form id="contactForm" class="mt-6 space-y-5">
+          <div>
+            <label for="name" class="block text-sm font-medium text-brand-blue mb-1">ชื่อ</label>
+            <input id="name" name="name" type="text" required placeholder="ชื่อ-นามสกุลของคุณ"
+                   class="w-full rounded-xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-300 focus:border-brand-pink">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-brand-blue mb-1">อีเมล</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com"
+                   class="w-full rounded-xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-300 focus:border-brand-pink">
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium text-brand-blue mb-1">ข้อความ</label>
+            <textarea id="message" name="message" rows="5" required placeholder="พิมพ์ข้อความของคุณที่นี่..."
+                      class="w-full rounded-xl border border-slate-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-300 focus:border-brand-pink"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-pink-500 to-blue-600 text-white font-semibold shadow-lg shadow-pink-200 hover:opacity-90 transition">
+            ส่งข้อความ
+          </button>
+          <p id="formMsg" class="hidden text-center text-sm text-green-600 font-medium">✓ กำลังเปิดแอปอีเมลของคุณ ขอบคุณที่ติดต่อมาครับ</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-brand-blue text-blue-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-3 gap-8 text-sm">
+      <div>
+        <p class="font-semibold text-white text-base">ปานเทพ ห่วงประโคน</p>
+        <p class="mt-2 text-blue-200">โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา<br>Student Portfolio สำหรับ TCAS</p>
+      </div>
+      <div>
+        <p class="font-semibold text-white">เมนู</p>
+        <ul class="mt-2 space-y-1">
+          <li><a href="index.html" class="hover:text-pink-300">หน้าแรก</a></li>
+          <li><a href="about.html" class="hover:text-pink-300">เกี่ยวกับฉัน</a></li>
+          <li><a href="projects.html" class="hover:text-pink-300">ผลงาน</a></li>
+          <li><a href="activities.html" class="hover:text-pink-300">กิจกรรม</a></li>
+          <li><a href="contact.html" class="hover:text-pink-300">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-white">ติดต่อ</p>
+        <ul class="mt-2 space-y-1">
+          <li>✉️ panthep.example@email.com</li>
+          <li>📞 08x-xxx-xxxx</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-blue-800 py-4 text-center text-xs text-blue-300">
+      © 2026 ปานเทพ ห่วงประโคน. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    // ---------- เมนูมือถือ ----------
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', !mobileMenu.classList.contains('hidden'));
+    });
+
+    // ---------- ฟอร์มติดต่อ ----------
+    // เว็บนี้เป็น Static (ไม่มี Backend) จึงส่งผ่าน mailto: ไปยังอีเมลของคุณ
+    // หากต้องการให้ส่งตรงโดยไม่เปิดแอปอีเมล สามารถเปลี่ยนไปใช้บริการเช่น Formspree ภายหลังได้
+    const TO_EMAIL = 'panthep.example@email.com'; // <-- เปลี่ยนเป็นอีเมลจริงของคุณ
+
+    document.getElementById('contactForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const subject = encodeURIComponent('ติดต่อจากเว็บไซต์ Portfolio: ' + name);
+      const body = encodeURIComponent('ชื่อ: ' + name + '\nอีเมล: ' + email + '\n\n' + message);
+
+      document.getElementById('formMsg').classList.remove('hidden');
+      window.location.href = 'mailto:' + TO_EMAIL + '?subject=' + subject + '&body=' + body;
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

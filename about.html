@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เกี่ยวกับฉัน | ปานเทพ ห่วงประโคน</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Prompt', 'sans-serif'] },
+          colors: {
+            brand: {
+              pink: '#EC4899',
+              pinkLight: '#FCE7F3',
+              blue: '#1E3A8A',
+              blueMid: '#2563EB',
+              blueLight: '#DBEAFE'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Prompt', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-slate-700 antialiased">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-pink-100">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 font-semibold text-brand-blue">
+        <span class="w-9 h-9 rounded-full bg-gradient-to-br from-pink-400 to-blue-600 text-white grid place-items-center text-sm">PT</span>
+        <span class="hidden sm:block">ปานเทพ ห่วงประโคน</span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-1 ml-auto text-sm font-medium">
+        <li><a href="index.html" class="px-3.5 py-2 rounded-full text-slate-600 hover:bg-pink-50 hover:text-brand-pink transition">หน้าแรก</a></li>
+        <li><a href="about.html" aria-current="page" class="px-3.5 py-2 rounded-full bg-brand-pink text-white shadow-sm">เกี่ยวกับฉัน</a></li>
+        <li><a href="projects.html" class="px-3.5 py-2 rounded-full text-slate-600 hover:bg-pink-50 hover:text-brand-pink transition">ผลงาน</a></li>
+        <li><a href="activities.html" class="px-3.5 py-2 rounded-full text-slate-600 hover:bg-pink-50 hover:text-brand-pink transition">กิจกรรม</a></li>
+        <li><a href="contact.html" class="px-3.5 py-2 rounded-full text-slate-600 hover:bg-pink-50 hover:text-brand-pink transition">ติดต่อ</a></li>
+      </ul>
+
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-brand-blue hover:bg-pink-50" aria-label="เปิดเมนู" aria-expanded="false">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+
+    <div id="mobileMenu" class="hidden md:hidden border-t border-pink-100 bg-white px-4 py-3 space-y-1 text-sm font-medium">
+      <a href="index.html" class="block px-4 py-2.5 rounded-xl text-slate-600 hover:bg-pink-50">หน้าแรก</a>
+      <a href="about.html" aria-current="page" class="block px-4 py-2.5 rounded-xl bg-brand-pink text-white">เกี่ยวกับฉัน</a>
+      <a href="projects.html" class="block px-4 py-2.5 rounded-xl text-slate-600 hover:bg-pink-50">ผลงาน</a>
+      <a href="activities.html" class="block px-4 py-2.5 rounded-xl text-slate-600 hover:bg-pink-50">กิจกรรม</a>
+      <a href="contact.html" class="block px-4 py-2.5 rounded-xl text-slate-600 hover:bg-pink-50">ติดต่อ</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== PAGE HEADER ===================== -->
+    <section class="bg-gradient-to-r from-pink-50 via-white to-blue-50 border-b border-pink-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 text-center">
+        <p class="text-brand-pink font-medium">About Me</p>
+        <h1 class="mt-1 text-3xl sm:text-4xl font-bold text-brand-blue">เกี่ยวกับฉัน</h1>
+        <p class="mt-2 text-slate-500">ประวัติส่วนตัว การศึกษา และเป้าหมายในการศึกษาต่อ</p>
+      </div>
+    </section>
+
+    <!-- ===================== PROFILE ===================== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 grid lg:grid-cols-5 gap-10 items-start">
+      <div class="lg:col-span-2 space-y-5">
+        <div class="relative">
+          <div class="absolute inset-0 -translate-x-3 translate-y-3 rounded-3xl bg-gradient-to-br from-pink-300 to-blue-400"></div>
+          <!-- เปลี่ยนเป็นรูปถ่ายของคุณ: images/about-photo.jpg -->
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80"
+               alt="รูปถ่ายนักเรียน"
+               onerror="this.onerror=null;this.src='https://placehold.co/800x800/FCE7F3/1E3A8A?text=About'"
+               class="relative w-full aspect-square object-cover rounded-3xl border-4 border-white shadow-lg">
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-md border border-blue-100">
+          <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียนของคุณ: images/study.jpg -->
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+               alt="บรรยากาศการเรียน"
+               onerror="this.onerror=null;this.src='https://placehold.co/800x450/DBEAFE/1E3A8A?text=Study'"
+               class="w-full aspect-video object-cover">
+        </div>
+      </div>
+
+      <div class="lg:col-span-3 space-y-8">
+        <!-- ข้อมูลส่วนตัว -->
+        <div class="bg-white rounded-2xl border border-pink-100 shadow-sm p-6">
+          <h2 class="text-xl font-bold text-brand-blue flex items-center gap-2">👤 ประวัติส่วนตัว</h2>
+          <dl class="mt-4 grid sm:grid-cols-2 gap-x-6 gap-y-3 text-sm">
+            <div><dt class="text-slate-400">ชื่อ-นามสกุล</dt><dd class="font-medium">นายปานเทพ ห่วงประโคน</dd></div>
+            <div><dt class="text-slate-400">ชื่อเล่น</dt><dd class="font-medium">เทพ</dd></div>
+            <div><dt class="text-slate-400">วันเกิด</dt><dd class="font-medium">1 มกราคม 2552 (ตัวอย่าง)</dd></div>
+            <div><dt class="text-slate-400">ภูมิลำเนา</dt><dd class="font-medium">กรุงเทพมหานคร</dd></div>
+            <div class="sm:col-span-2"><dt class="text-slate-400">งานอดิเรก</dt><dd class="font-medium">เขียนโปรแกรม, อ่านหนังสือ, เล่นกีตาร์, ทำกิจกรรมอาสา</dd></div>
+          </dl>
+        </div>
+
+        <!-- การศึกษา -->
+        <div class="bg-white rounded-2xl border border-blue-100 shadow-sm p-6">
+          <h2 class="text-xl font-bold text-brand-blue flex items-center gap-2">🎓 ข้อมูลการศึกษา</h2>
+          <ol class="mt-5 relative border-l-2 border-pink-200 ml-2 space-y-6">
+            <li class="pl-6 relative">
+              <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand-pink border-2 border-white"></span>
+              <p class="text-xs text-brand-pink font-medium">2565 – ปัจจุบัน</p>
+              <p class="font-semibold text-brand-blue">โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+              <p class="text-sm text-slate-500">ระดับมัธยมศึกษาตอนปลาย แผนการเรียนวิทย์-คณิต</p>
+            </li>
+            <li class="pl-6 relative">
+              <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-brand-blueMid border-2 border-white"></span>
+              <p class="text-xs text-brand-blueMid font-medium">2562 – 2565</p>
+              <p class="font-semibold text-brand-blue">โรงเรียนมัธยมต้นของคุณ</p>
+              <p class="text-sm text-slate-500">ระดับมัธยมศึกษาตอนต้น</p>
+            </li>
+          </ol>
+
+          <!-- GPAX -->
+          <div class="mt-6 rounded-xl bg-gradient-to-r from-pink-50 to-blue-50 p-4 flex items-center justify-between">
+            <div>
+              <p class="text-sm text-slate-500">เกรดเฉลี่ยสะสม (GPAX)</p>
+              <p class="text-3xl font-bold text-brand-pink">3.85</p>
+            </div>
+            <p class="text-xs text-slate-400 text-right">ข้อมูล ณ ภาคเรียนที่ 5<br>(ตัวอย่าง — แก้ไขเป็นค่าจริง)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STATEMENT OF PURPOSE ===================== -->
+    <section class="bg-gradient-to-br from-blue-50 to-pink-50 border-y border-pink-100">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 py-14">
+        <p class="text-brand-pink font-medium text-center">Statement of Purpose</p>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-bold text-brand-blue text-center">เป้าหมายและแรงบันดาลใจ</h2>
+        <div class="mt-8 bg-white rounded-3xl shadow-md border border-pink-100 p-6 sm:p-10 leading-loose text-slate-600 space-y-4">
+          <!-- แก้ไขข้อความ Statement of Purpose ตามความเป็นจริงของคุณ -->
+          <p>
+            ผมสนใจด้านเทคโนโลยีมาตั้งแต่ชั้นมัธยมต้น เมื่อได้ลองเขียนโปรแกรมง่าย ๆ เพื่อช่วยจัดตารางอ่านหนังสือของตัวเอง
+            ผมรู้สึกว่าการได้เห็นสิ่งที่คิดกลายเป็นเครื่องมือที่ใช้งานได้จริงเป็นเรื่องที่น่าตื่นเต้นมาก
+          </p>
+          <p>
+            ตลอดช่วงมัธยมปลาย ผมได้ลงมือทำโครงงานทั้งด้านวิทยาศาสตร์และเทคโนโลยี เข้าร่วมค่ายวิชาการ และทำกิจกรรมจิตอาสา
+            ซึ่งช่วยให้ผมพัฒนาทักษะการคิดวิเคราะห์ การทำงานเป็นทีม และความรับผิดชอบต่อสังคมไปพร้อมกัน
+          </p>
+          <p>
+            ผมเลือกเรียน<strong class="text-brand-blue">คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</strong>
+            เพราะต้องการนำความรู้ไปพัฒนานวัตกรรมที่ช่วยแก้ปัญหาให้คนรอบข้างได้จริง
+            และตั้งใจจะเป็นวิศวกรที่ใช้เทคโนโลยีเพื่อสร้างประโยชน์ต่อสังคม
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <div class="text-center mb-10">
+        <p class="text-brand-pink font-medium">Skills</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-brand-blue">ทักษะความสามารถ</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="bg-white rounded-2xl border border-pink-100 shadow-sm p-5">
+          <div class="flex items-center gap-3">
+            <span class="w-12 h-12 rounded-xl bg-brand-pinkLight grid place-items-center text-2xl">💻</span>
+            <div class="flex-1">
+              <p class="font-semibold text-brand-blue">การเขียนโปรแกรม</p>
+              <p class="text-xs text-slate-400">HTML, CSS, JavaScript, Python</p>
+            </div>
+          </div>
+          <div class="mt-4 h-2 rounded-full bg-pink-100"><div class="h-2 rounded-full bg-brand-pink" style="width:85%"></div></div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-blue-100 shadow-sm p-5">
+          <div class="flex items-center gap-3">
+            <span class="w-12 h-12 rounded-xl bg-brand-blueLight grid place-items-center text-2xl">🔬</span>
+            <div class="flex-1">
+              <p class="font-semibold text-brand-blue">วิทยาศาสตร์และการทดลอง</p>
+              <p class="text-xs text-slate-400">ออกแบบการทดลอง, วิเคราะห์ผล</p>
+            </div>
+          </div>
+          <div class="mt-4 h-2 rounded-full bg-blue-100"><div class="h-2 rounded-full bg-brand-blueMid" style="width:80%"></div></div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-pink-100 shadow-sm p-5">
+          <div class="flex items-center gap-3">
+            <span class="w-12 h-12 rounded-xl bg-brand-pinkLight grid place-items-center text-2xl">📊</span>
+            <div class="flex-1">
+              <p class="font-semibold text-brand-blue">การวิเคราะห์ข้อมูล</p>
+              <p class="text-xs text-slate-400">Excel, Google Sheets, สถิติเบื้องต้น</p>
+            </div>
+          </div>
+          <div class="mt-4 h-2 rounded-full bg-pink-100"><div class="h-2 rounded-full bg-brand-pink" style="width:75%"></div></div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-blue-100 shadow-sm p-5">
+          <div class="flex items-center gap-3">
+            <span class="w-12 h-12 rounded-xl bg-brand-blueLight grid place-items-center text-2xl">🗣️</span>
+            <div class="flex-1">
+              <p class="font-semibold text-brand-blue">การนำเสนอและสื่อสาร</p>
+              <p class="text-xs text-slate-400">พูดต่อหน้าชุมชน, ทำสไลด์</p>
+            </div>
+          </div>
+          <div class="mt-4 h-2 rounded-full bg-blue-100"><div class="h-2 rounded-full bg-brand-blueMid" style="width:80%"></div></div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-pink-100 shadow-sm p-5">
+          <div class="flex items-center gap-3">
+            <span class="w-12 h-12 rounded-xl bg-brand-pinkLight grid place-items-center text-2xl">🤝</span>
+            <div class="flex-1">
+              <p class="font-semibold text-brand-blue">ทำงานเป็นทีม / ภาวะผู้นำ</p>
+              <p class="text-xs text-slate-400">หัวหน้าโครงงาน, ประธานชมรม</p>
+            </div>
+          </div>
+          <div class="mt-4 h-2 rounded-full bg-pink-100"><div class="h-2 rounded-full bg-brand-pink" style="width:90%"></div></div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-blue-100 shadow-sm p-5">
+          <div class="flex items-center gap-3">
+            <span class="w-12 h-12 rounded-xl bg-brand-blueLight grid place-items-center text-2xl">🌐</span>
+            <div class="flex-1">
+              <p class="font-semibold text-brand-blue">ภาษาอังกฤษ</p>
+              <p class="text-xs text-slate-400">อ่านบทความวิชาการ, สื่อสารเบื้องต้น</p>
+            </div>
+          </div>
+          <div class="mt-4 h-2 rounded-full bg-blue-100"><div class="h-2 rounded-full bg-brand-blueMid" style="width:70%"></div></div>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="projects.html" class="inline-block px-7 py-3 rounded-full bg-brand-pink text-white font-medium shadow-lg shadow-pink-200 hover:bg-pink-600 transition">ดูผลงานของฉัน →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-brand-blue text-blue-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-3 gap-8 text-sm">
+      <div>
+        <p class="font-semibold text-white text-base">ปานเทพ ห่วงประโคน</p>
+        <p class="mt-2 text-blue-200">โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา<br>Student Portfolio สำหรับ TCAS</p>
+      </div>
+      <div>
+        <p class="font-semibold text-white">เมนู</p>
+        <ul class="mt-2 space-y-1">
+          <li><a href="index.html" class="hover:text-pink-300">หน้าแรก</a></li>
+          <li><a href="about.html" class="hover:text-pink-300">เกี่ยวกับฉัน</a></li>
+          <li><a href="projects.html" class="hover:text-pink-300">ผลงาน</a></li>
+          <li><a href="activities.html" class="hover:text-pink-300">กิจกรรม</a></li>
+          <li><a href="contact.html" class="hover:text-pink-300">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-white">ติดต่อ</p>
+        <ul class="mt-2 space-y-1">
+          <li>✉️ panthep.example@email.com</li>
+          <li>📞 08x-xxx-xxxx</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-blue-800 py-4 text-center text-xs text-blue-300">
+      © 2026 ปานเทพ ห่วงประโคน. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', !mobileMenu.classList.contains('hidden'));
+    });
+  </script>
+</body>
+</html>
